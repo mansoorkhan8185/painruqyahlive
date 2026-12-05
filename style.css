@@ -30,3 +30,11 @@ label{display:block;margin:10px 0;font-size:17px}input:not([type=checkbox]):not(
 textarea#out{margin:8px 0}.prose{max-width:720px;padding-block:20px}.prose h2{font-size:22px}
 nav a{white-space:nowrap}.logo{white-space:nowrap}
 @media(max-width:560px){.logo small{display:none}.logo{font-size:18px}nav{gap:10px}nav a{font-size:15px}}
+.langs{display:flex;gap:8px;padding-block:0 6px;font-size:14px}.langs a{padding:1px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--mute);background:var(--bg)}.langs a.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+html[lang=en] body{font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.7}
+html[lang=en] h1,html[lang=en] h2,html[lang=en] legend,html[lang=en] .logo{font-family:Inter,system-ui,sans-serif;line-height:1.25;letter-spacing:-.01em}
+html[lang=en] .steps span,html[lang=en] details p{line-height:1.6}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] legend,html[lang=ar] .logo{font-family:'Noto Naskh Arabic',serif;line-height:1.7}
+html[lang=ar] .logo small,html[lang=en] .logo small{display:none}
+html[lang=en] .logo,html[lang=ar] .logo{font-weight:700}
+.top .langs{justify-content:flex-start;padding-block:0 8px}
