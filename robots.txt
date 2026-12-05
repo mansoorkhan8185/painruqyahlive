@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mansoorkhan8185.github.io/painruqyahlive/sitemap.xml
